@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "username": "arjun_dev",
+    "email": "arjun.dev@example.com",
+    "password": "Arjun@123",
+    "location": "Meerut, Uttar Pradesh, India",
+    "age": 24,
+    "gender": "Male",
+    "car": "BMW"
+  },
+  {
+    "id": 2,
+    "username": "priya_singh",
+    "email": "priya.singh@example.com",
+    "password": "Priya@456",
+    "location": "Delhi, India",
+    "age": 29,
+    "gender": "Female",
+    "car": "Audi"
+  },
+  {
+    "id": 3,
+    "username": "rahul_k",
+    "email": "rahul.k@example.com",
+    "password": "Rahul@789",
+    "location": "Mumbai, Maharashtra, India",
+    "age": 22,
+    "gender": "Male",
+    "car": "Mercedes"
+  },
+  {
+    "id": 4,
+    "username": "sneha_gupta",
+    "email": "sneha.gupta@example.com",
+    "password": "Sneha@321",
+    "location": "Lucknow, Uttar Pradesh, India",
+    "age": 31,
+    "gender": "Female",
+    "car": "BMW"
+  },
+  {
+    "id": 5,
+    "username": "vikram_r",
+    "email": "vikram.r@example.com",
+    "password": "Vikram@654",
+    "location": "Bengaluru, Karnataka, India",
+    "age": 27,
+    "gender": "Male",
+    "car": "Audi"
+  },
+  {
+    "id": 6,
+    "username": "ananya_sharma",
+    "email": "ananya.sharma@example.com",
+    "password": "Ananya@987",
+    "location": "Pune, Maharashtra, India",
+    "age": 25,
+    "gender": "Female",
+    "car": "Mercedes"
+  },
+  {
+    "id": 7,
+    "username": "karan_mehta",
+    "email": "karan.mehta@example.com",
+    "password": "Karan@159",
+    "location": "Ahmedabad, Gujarat, India",
+    "age": 35,
+    "gender": "Male",
+    "car": "BMW"
+  },
+  {
+    "id": 8,
+    "username": "isha_verma",
+    "email": "isha.verma@example.com",
+    "password": "Isha@753",
+    "location": "Jaipur, Rajasthan, India",
+    "age": 21,
+    "gender": "Female",
+    "car": "Audi"
+  },
+  {
+    "id": 9,
+    "username": "aditya_joshi",
+    "email": "aditya.joshi@example.com",
+    "password": "Aditya@246",
+    "location": "Chandigarh, India",
+    "age": 30,
+    "gender": "Male",
+    "car": "Mercedes"
+  },
+  {
+    "id": 10,
+    "username": "meera_nair",
+    "email": "meera.nair@example.com",
+    "password": "Meera@864",
+    "location": "Kochi, Kerala, India",
+    "age": 28,
+    "gender": "Female",
+    "car": "BMW"
+  }
+]
