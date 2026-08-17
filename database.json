@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "name": "newUser",
+        "age": 34,
+        "height": 1.87,
+        "weight": 87.0,
+        "bmi": 248791.79,
+        "verdict": "Obese"
+    }
+]
