@@ -1,3 +1,7 @@
+"""
+This is server side BMI calculator - Here you can enter you're detailes and check the BMI, and then store into 
+database.json file 
+"""
 import json
 from fastapi import FastAPI
 from typing import Annotated
