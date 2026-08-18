@@ -1,3 +1,7 @@
+"""
+This is server side BMI calculator - Here you can enter you're detailes and check the BMI, and then store into 
+database.json file 
+"""
 import json
 from fastapi import FastAPI, HTTPException
 from typing import Annotated
@@ -126,6 +130,7 @@ def check_bmi(user: user_model):
     save_users(users)
     next_id += 1
 
+<<<<<<< HEAD
     # 5. Return the created record (status code 200 by default)
     return new_user
 
@@ -226,3 +231,7 @@ def delete_user(user_id: int):
     save_users(remaining)
 
     return {"message": f"User with ID {user_id} deleted successfully"}
+=======
+    # 7. Return the created user object as response
+    return new_user
+>>>>>>> 0713f0bbed41ac7a40d4656ed1a950d668fb811d
